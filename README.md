@@ -8,5 +8,3 @@ I design, ship and govern production generative AI systems at institutional scal
 * **Sovereign & Local-First AI:** Multi-model routing, on-premise inference and GDPR-compliant data pipelines that reduce vendor lock-in.
 * **LLM Evaluation & Governance:** Agentic workflows, systematic evaluation harnesses and practical EU AI Act readiness for public-sector and regulated organizations.
 * **Peer-Reviewed Research:** Co-author on empirical software engineering and AI-assisted development research, including [*Exploring Prompt Engineering with Large Language Models in the Context of Software Maintenance*](https://doi.org/10.1007/978-3-031-92602-0_10).
-
-📫 **Connect:** [LinkedIn](www.linkedin.com/in/joonas-uusnäkki-82300a198)
